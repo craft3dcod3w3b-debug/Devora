@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Layout from './components/layout/Layout';
 import { ThemeProvider } from './context/ThemeContext';
 
@@ -50,6 +51,7 @@ function App() {
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>
+        <SpeedInsights />
       </BrowserRouter>
     </ThemeProvider>
   );
